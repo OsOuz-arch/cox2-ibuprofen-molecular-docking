@@ -1,5 +1,5 @@
 # Molecular Docking & Cheminformatics Benchmarking of (S)-Ibuprofen in COX-2 (PDB: 4PH9)
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24698843)
 
 
 ![Python](https://shields.io)
