@@ -1,4 +1,6 @@
 # Molecular Docking & Cheminformatics Benchmarking of (S)-Ibuprofen in COX-2 (PDB: 4PH9)
+[![DOI](https://zenodo.org)](https://doi.org)
+
 
 ![Python](https://shields.io)
 ![AutoDock Vina](https://shields.io)
